@@ -1,0 +1,679 @@
+@import url("../css/font.css");
+
+
+:root {
+    --primary-color: #ffc72c;
+    --white-color: #ffffff;
+    --black-color: #222222;
+    --gray-color: #777777;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+body {
+    font-family: 'Pretendard';
+    color: var(--black-color);
+}
+
+
+/* common css  */
+.container {
+    width: 100%;
+    max-width: 95rem;
+    margin: 0 auto;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+}
+
+.title {
+    font-family: 'PayboocFont';
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.6;
+    
+}
+
+
+.d-flex {
+    display: flex;
+}
+
+.pc-none {
+    display: none;
+}
+
+
+
+/* header  */
+.header {
+    background-color: var(--white-color);
+    border-bottom: 1px solid #ddd;
+    height: 6.25rem;
+}
+.header .container {
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+.logo {
+    display: block;
+    width: 8.375rem;
+}
+.logo img {
+    width: 100%;
+}
+
+.menu-list a {
+    display: block;
+    padding: 0 1.5rem;
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: var(--black-color);
+}
+
+/* kv section  */
+.kv-sec {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.kv-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.kv-sec .container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.kv-title {
+    font-family: 'PayboocFont';
+    font-size: 4.625rem;
+    line-height: 1.4;
+    color: var(--white-color);
+    letter-spacing: -0.23rem;
+    font-weight: 700;
+}
+
+/* info section  */
+.info-sec {
+    width: 100%;
+    height: 100vh;
+    background-image: url("/assets/images/bg_main_2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: var(--white-color);
+    position: relative;
+}
+.info-sec .container {
+    position: absolute;
+}
+
+.info-title-wrap {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.info-counter-container {
+    bottom: 6.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    justify-content: space-around;
+}
+.info-counter-wrap {
+    text-align: center;
+}
+.info-desc {
+    font-size: 1.125rem;
+    font-weight: bold;
+    line-height: 1.6;
+}
+.counter {
+    font-size: 5.25rem;
+    letter-spacing: -0.262rem;
+    margin-top: 1rem;
+    font-weight: 200;
+}
+.counter-add {
+    font-size: 0.875rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    opacity: 0.7;
+}
+
+/* value section  */
+
+.value-sec {
+    padding-top: 6.25rem;
+}
+.value-sec .title {
+    margin-bottom: 3.5rem;
+    text-align: center;
+}
+.value-list {
+    display: flex;
+    gap: 6.5rem;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+.value-list:last-child {
+    margin-bottom: 0;
+}
+.value-list.reverse {
+    flex-direction: row-reverse;
+}
+.value-img {
+    width: 45rem;
+    height: 27.5rem;
+    border-radius: 0.625rem;
+    overflow: hidden;
+}
+.value-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.value-list.reverse .value-text {
+    text-align: right;
+}
+
+.value-text {
+    width: 27.5rem;
+}
+.value-desc {
+    color: var(--gray-color);
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+.value-title {
+    font-size: 3rem;
+    letter-spacing: -0.15rem;
+    line-height: 1.4;
+}
+.slogan {
+    font-size: 3rem;
+    line-height: 1.4;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* travel section  */
+.travel-sec {
+    padding-top: 6.25rem;
+}
+.travel-sec .title {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+.travel-wrap {
+    gap: 1rem;
+}
+.travel-item {
+    width: calc((100% - 7rem) / 8);
+    height: 31.25rem;
+    border-radius: 0.75rem;
+    position: relative;
+    overflow: hidden;
+    /* flex: 1; */
+    flex-grow: 1;
+    flex-shrink: 1;
+    transition: width 0.4s ease-in-out;
+}
+.travel-item::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgb(0, 0, 0);
+    opacity: 0.2;
+    z-index: 2;
+}
+.travel-item1 {
+    background-image: url("/assets/images/bg_category_1.jpg");
+    background-repeat: repeat;
+    background-size: cover;
+    background-position: center;
+}
+.travel-text {
+    position: absolute;
+    top: 45%;
+    /* transform: translateY(-50%); */
+    width: 100%;
+    text-align: center;
+    color: var(--white-color);
+    z-index: 3;
+}
+.travel-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    line-height: 1.3;
+}
+.travel-desc {
+    font-size: 1rem;
+    line-height: 1.8;
+    opacity: 0;
+}   
+
+@media (hover: hover) {
+    .travel-item:hover {
+        width: 20%;
+        flex-grow: 0;
+        flex-shrink: 0;
+        /* flex: 0 0 auto; */
+    }
+    .travel-item:hover::after {
+        opacity: 0.6;
+    }
+    .travel-item:hover .travel-text {
+        top: 40%;
+    }
+    .travel-item:hover .travel-title {
+        font-size: 2.25rem;
+    }
+    .travel-item:hover .travel-desc {
+        opacity: 1;
+        transition: opacity 0.3s 0.3s ease-in-out;
+    }
+}
+
+
+/* news section  */
+.news-sec {
+    padding-top: 6.25rem;
+    padding-bottom: 10rem;
+}
+.news-sec .container {
+    justify-content: space-between;
+    gap: 7.563rem;
+}
+.news-title-wrap {
+    flex-shrink: 0;
+}
+.news-title-wrap .title {
+    margin-bottom: 1rem;
+}
+.news-title-wrap a {
+    font-size: 1rem;
+    padding-right: 1.25rem;
+    position: relative;
+}
+.news-title-wrap a::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-top: 1px solid var(--black-color);
+    border-right: 1px solid var(--black-color);
+    transform: rotate(45deg);
+    right: 0;
+    top: 5px;
+}
+
+.news-list {
+    flex: 1;
+    border-top: 2px solid var(--black-color);
+}
+.news-list a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.75rem 0;
+    border-bottom: 1px solid #ddd;
+}
+.news-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    padding-right: 1.875rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+
+}
+.date {
+    font-size: 1rem;
+    color: #555555;
+}
+
+
+/* footer  */
+
+.footer-top {
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+.footer-top > .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+.footer-top ul {
+    display: flex;
+}
+.footer-menu {
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+.footer-menu li::after {
+    display: inline-block;
+    content: "";
+    width: 1px;
+    height: 0.625rem;
+    background: #dddddd;
+    margin: 0 1rem;
+}
+.sns-menu {
+    gap: 1rem;
+}
+.sns-menu img {
+    width: 2rem;
+}
+
+.footer-bottom {
+    background-color: #f4f6f9;
+    padding: 3.5rem 0 4.875rem;
+}
+
+.footer-logo {
+    align-items: center;
+}
+.footer-logo span {
+    font-size: 0.875rem;
+    font-weight: bold;
+    padding-right: 1rem;
+}
+.footer-logo img {
+    width: 8.125rem;
+}
+
+.footer-info {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info-left {
+    margin: 2rem 0;
+    font-size: 0.75rem;
+}
+.footer-info-left span {
+    display: inline-block;
+    line-height: 1.8;
+}
+.footer-info-left span:not(:first-of-type)::before {
+    display: inline-block;
+    content: "";
+    width: 1px;
+    height: 0.625rem;
+    background: #ddd;
+    margin-right: 0.375rem;
+    margin-left: 0.5rem;
+}
+
+.footer-info-left a {
+    text-decoration: underline;
+    font-weight: 600;
+    margin: 0 0.75rem;
+} 
+
+.footer-info-right {
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    position: relative;
+}
+.footer-info-right::before {
+    display: block;
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 5.625rem;
+    background: #ddd;
+    top: 50%;
+    left: -50%;
+    transform: translateY(-50%);
+}
+
+.footer-info-right span {
+    width: 3.75rem;
+    display: inline-block;
+    margin-right: 2.1875rem;
+}
+
+.footer-award {
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.copyright {
+    font-size: 0.75rem;
+    line-height: 1.8;
+}
+
+
+
+@media(max-width: 1023px) {
+    /* common css  */
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .pc-none {
+        display: block;
+    }
+    .mo-none {
+        display: none;
+    }
+
+
+    /* header  */
+    .header {
+        height: 3.75rem;
+    }
+    .header nav {
+        display: none;
+    }
+    .logo {
+        width: 5.625rem;
+    }
+
+    /* kv section  */
+    .kv-title {
+        font-size: 2rem;
+    }
+
+    /* info section  */
+
+    .info-sec {
+        padding-top: 36.94vw;
+        padding-bottom: 17.22vw;
+    }
+
+    .info-sec .container {
+        position: static;
+    }
+    .info-title-wrap {
+        transform: inherit;
+        padding-bottom: 11.11vw;
+    }
+    .info-counter-container {
+        flex-direction: column;
+        gap: 1.5rem;
+        transform: inherit;
+    }
+    .info-counter-wrap {
+        text-align: left;
+    }
+    .info-desc {
+        font-size: 1rem;
+    }
+    .counter {
+        font-size: 1.75rem;
+        margin-top: 0.5rem;
+    }
+    .counter-add {
+        font-size: 0.75rem;
+    }
+
+
+    /* value section  */
+
+    .value-sec {
+        padding-top: 3.5rem;
+    }
+    .value-sec .title {
+        text-align: left;
+        margin-bottom: 1.38rem;
+    }
+    .value-img {
+        height: auto;
+        flex: 1;
+    }
+    .value-text {
+        width: 30vw;
+    }
+    .value-desc {
+        font-size: 1rem;
+    }
+    .value-title, .slogan {
+        font-size: 1.375rem;
+    }
+    .value-list.reverse .value-text {
+        text-align: left;
+    }
+
+
+    /* travel section  */
+
+    .travel-sec {
+        padding-top: 3.5rem;
+    }
+    .travel-sec .title {
+        margin-bottom: 1.38rem;
+        text-align: left;
+    }
+    .travel-wrap {
+        flex-wrap: wrap;
+    }
+    .travel-item {
+        width: calc((100% - 1rem) / 2);
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+    .travel-title {
+        font-size: 1.125rem;
+    }
+
+    /* news section  */
+    .news-sec {
+        padding-top: 3.5rem;
+        padding-bottom: 5rem;
+    }
+    .news-sec .container  {
+        flex-direction: column;
+        gap: 0;
+    }
+    .news-title-wrap .title {
+        margin-bottom: 0;
+    }
+    .news-title-wrap a {
+        display: block;
+        margin-bottom: 1rem;
+    }
+    .news-title-wrap a::after {
+        top: 15px;
+    }
+    .news-list a {
+        padding: 1rem 0;
+    }
+    .news-title {
+        font-size: 1rem;
+        padding-right: 0;
+    }
+    .date {
+        display: none;
+    }
+
+    /* footer  */
+
+    .footer-top > .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .footer-menu {
+        flex-wrap: wrap;
+    }
+    .footer-menu li::after{
+        margin: 0 0.5rem;
+    }
+    .sns-menu {
+        margin-top: 1rem;
+    }
+
+    .footer-bottom {
+        padding: 1rem 0 2rem;
+    }
+
+    .footer-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .footer-info-left {
+        margin-top: 1rem;
+        margin-bottom: 0;
+    }
+    .footer-info-left span {
+        display: block;
+    }
+    .footer-info-left span:not(:first-of-type)::before {
+        display: none;
+    }
+    .footer-info-left a {
+        margin: 0 0.25rem;
+    }
+    .footer-info-right {
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid #ddd;
+        width: 100%;
+    }
+    .footer-info-right::after {
+        display: none;
+    }
+    .footer-award {
+        display: none;
+    }
+    .copyright {
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 749px) {
+    .value-list, .value-list.reverse {
+        flex-direction: column;
+    }
+    .value-list {
+        gap: 0.75rem;
+    }
+    .value-img, .value-text {
+        width: 100%;
+    }
+}
